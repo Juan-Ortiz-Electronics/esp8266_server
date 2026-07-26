@@ -1,5 +1,5 @@
 const path = require('node:path');
-const { Jimp, intToRGBA } = require('jimp');
+const { Jimp } = require('jimp');
 
 const yOffset = 24;
 const xOffset = 5;
@@ -18,11 +18,4 @@ const xGap = 20;
       copy.write(miniImgPath)
     }
   }
-  for(let i=yOffset; i<yOffset + pixelCount; i++){
-    let row = []
-    for(let j=xOffset; j<xOffset + pixelCount; j++){
-      row.push(image.getPixelColor(j,i));
-    }
-  }
-   
 })()

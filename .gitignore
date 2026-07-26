@@ -17,3 +17,4 @@ node_modules
 .pnp.*
 assets/*
 !assets/8x8emoji.png
+.DS_Store
